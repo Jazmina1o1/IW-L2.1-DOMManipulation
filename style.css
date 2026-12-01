@@ -21,3 +21,23 @@ button#mango {
   margin: 20px auto;
   padding: 20px;
 }
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 300px;
+  margin: 8px auto;
+  font-weight: 700;
+}
+
+.remove-button {
+  border: 0;
+  border-radius: 50%;
+  background-color: #ba1a62;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  width: 28px;
+  height: 28px;
+}

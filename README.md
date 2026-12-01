@@ -36,14 +36,15 @@ As written, this lesson occurs entirely in JavaScript - the starting and ending 
 What should happen when you press any of the three buttons currently shown on screen. Additionally, study the source code and identify each of the following:
 
 1. What is the ID of the apple button?
-
+apple
 2. What is the ID of the banana button?
-
+banana
 3. What is the ID of the mango button?
-
+mango
 4. What is the ID of the green box?
-
+shopping-cart
 5. What is the ID of the part of the code where your total amount due will appear?
+total-span
 
 ## Extensions
 ### Mild Activities
